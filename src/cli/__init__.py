@@ -1,0 +1,3 @@
+"""
+Lord Code CLI package.
+"""
